@@ -1,0 +1,495 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="ja" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>第 2 章 構造と部品 &mdash; 自転車入門</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=4149e0ac" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=19757887"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/translations.js?v=4755f45a"></script>
+      <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="genindex.html" />
+    <link rel="search" title="検索" href="search.html" />
+    <link rel="next" title="第 3 章 自転車の種類" href="03_types.html" />
+    <link rel="prev" title="第 1 章 自転車の概要" href="01_overview.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            自転車入門
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">はじめに</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="preface.html">はじめに</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">第 1 部 自転車を知る</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="01_overview.html">第 1 章 自転車の概要</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">第 2 章 構造と部品</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id2">全体図と各部の名称</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id3">フレーム</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id4">形状</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id5">素材</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id6">駆動系</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id7">ギア比と進む距離</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id8">変速機</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id9">ブレーキ</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id10">ホイールとタイヤ</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id11">ホイールの構成</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id12">タイヤのサイズ表記</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id13">タイヤの種類</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id14">バルブの種類</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id15">ハンドル、サドル、その他</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id16">ハンドル</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id17">サドルとシートポスト</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id18">その他の部品</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="03_types.html">第 3 章 自転車の種類</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_uses.html">第 4 章 用途</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">第 2 部 選ぶ・そろえる</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="05_choosing.html">第 5 章 選び方</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_equipment.html">第 6 章 装備とアクセサリー</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">第 3 部 乗る</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="07_rules.html">第 7 章 交通ルールと法律</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_safety.html">第 8 章 安全な乗り方</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_riding_tips.html">第 9 章 快適に乗るコツ</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">第 4 部 手入れ</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="10_maintenance.html">第 10 章 整備方法</a></li>
+<li class="toctree-l1"><a class="reference internal" href="11_troubleshooting.html">第 11 章 トラブルと対処</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">付録</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="checklist.html">チェックリスト</a></li>
+<li class="toctree-l1"><a class="reference internal" href="glossary.html">用語集</a></li>
+<li class="toctree-l1"><a class="reference internal" href="references.html">参考文献</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">自転車入門</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">第 2 章 構造と部品</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="ch-structure">
+<span id="id1"></span><h1>第 2 章 構造と部品<a class="headerlink" href="#ch-structure" title="Link to this heading"></a></h1>
+<p>自転車の種類の違いや選び方、整備の方法を理解するには、部品の名前と働きを知っておく必要がある。本章では、自転車を構成する主な部品を順に説明する。</p>
+<section id="id2">
+<h2>全体図と各部の名称<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+<p><a class="reference internal" href="#fig-parts"><span class="std std-numref">図 3</span></a> に、クロスバイクを例に主な部品の名称を示す。シティサイクルでも、部品の形は違うものの、基本的な構成は同じである。</p>
+<figure class="align-default" id="id19">
+<span id="fig-parts"></span><a class="reference internal image-reference" href="_images/bicycle_parts.png"><img alt="自転車の各部の名称" src="_images/bicycle_parts.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">図 3 </span><span class="caption-text">自転車の各部の名称</span><a class="headerlink" href="#id19" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>自転車の部品は、働きによって次のように分けられる。</p>
+<table class="docutils align-default" id="id20">
+<caption><span class="caption-number">表 3 </span><span class="caption-text">部品の分類</span><a class="headerlink" href="#id20" title="Link to this table"></a></caption>
+<colgroup>
+<col style="width: 20.0%" />
+<col style="width: 40.0%" />
+<col style="width: 40.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>分類</p></th>
+<th class="head"><p>働き</p></th>
+<th class="head"><p>主な部品</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>車体</p></td>
+<td><p>全体を支え、人を乗せる</p></td>
+<td><p>フレーム、フロントフォーク</p></td>
+</tr>
+<tr class="row-odd"><td><p>駆動系</p></td>
+<td><p>脚の力を後輪に伝える</p></td>
+<td><p>ペダル、クランク、チェーンリング、チェーン、スプロケット</p></td>
+</tr>
+<tr class="row-even"><td><p>変速機</p></td>
+<td><p>ペダルの重さを切り替える</p></td>
+<td><p>ディレイラー、内装変速ハブ、変速レバー</p></td>
+</tr>
+<tr class="row-odd"><td><p>制動装置</p></td>
+<td><p>速度を落とし、止まる</p></td>
+<td><p>ブレーキ本体、ブレーキレバー</p></td>
+</tr>
+<tr class="row-even"><td><p>車輪</p></td>
+<td><p>地面に接して転がる</p></td>
+<td><p>タイヤ、チューブ、リム、スポーク、ハブ</p></td>
+</tr>
+<tr class="row-odd"><td><p>操作・乗車</p></td>
+<td><p>体を支え、向きを変える</p></td>
+<td><p>ハンドル、ステム、サドル、シートポスト</p></td>
+</tr>
+<tr class="row-even"><td><p>付属品</p></td>
+<td><p>安全性や使いやすさを高める</p></td>
+<td><p>ライト、ベル、スタンド、泥よけ、かご、キャリア</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id3">
+<h2>フレーム<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<p>フレームは自転車の骨格であり、すべての部品はフレームに取り付けられる。</p>
+<section id="id4">
+<h3>形状<a class="headerlink" href="#id4" title="Link to this heading"></a></h3>
+<p>スポーツ車の多くは、前の三角形と後ろの三角形を組み合わせた「ダイヤモンドフレーム」を使う。三角形は力がかかっても形が崩れにくいため、軽くて丈夫なフレームを作れる。前の三角形はトップチューブ、ダウンチューブ、シートチューブで、後ろの三角形はシートステー、チェーンステー、シートチューブで構成される。</p>
+<p>シティサイクルでは、トップチューブを低くしたり、なくしたりしたフレームが多い。またぎやすく、スカートでも乗りやすい反面、同じ強度を確保するためにフレームが重くなりやすい。</p>
+</section>
+<section id="id5">
+<h3>素材<a class="headerlink" href="#id5" title="Link to this heading"></a></h3>
+<p>フレームの素材によって、重さ、乗り心地、価格、耐久性が変わる。</p>
+<table class="docutils align-default" id="id21">
+<caption><span class="caption-number">表 4 </span><span class="caption-text">フレームの主な素材</span><a class="headerlink" href="#id21" title="Link to this table"></a></caption>
+<colgroup>
+<col style="width: 16.0%" />
+<col style="width: 28.0%" />
+<col style="width: 28.0%" />
+<col style="width: 28.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>素材</p></th>
+<th class="head"><p>長所</p></th>
+<th class="head"><p>短所</p></th>
+<th class="head"><p>主な用途</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>スチール（鉄）</p></td>
+<td><p>丈夫で修理しやすい。しなりがあり、乗り心地がやわらかい。</p></td>
+<td><p>重い。塗装がはがれるとさびる。</p></td>
+<td><p>シティサイクル、ランドナー、ツーリング車</p></td>
+</tr>
+<tr class="row-odd"><td><p>アルミ</p></td>
+<td><p>軽く、さびにくい。価格が手ごろ。</p></td>
+<td><p>乗り心地がやや硬い。曲がると修理しにくい。</p></td>
+<td><p>クロスバイク、入門用のロードバイク、マウンテンバイク</p></td>
+</tr>
+<tr class="row-even"><td><p>カーボン</p></td>
+<td><p>非常に軽い。形の自由度が高く、乗り心地を調整しやすい。</p></td>
+<td><p>高価。強い衝撃で割れることがあり、傷の点検が必要。</p></td>
+<td><p>中級以上のロードバイク</p></td>
+</tr>
+<tr class="row-odd"><td><p>チタン</p></td>
+<td><p>軽く、さびない。丈夫で長持ちする。</p></td>
+<td><p>非常に高価。</p></td>
+<td><p>長く使うことを重視したスポーツ車</p></td>
+</tr>
+</tbody>
+</table>
+<p>スチールのうち、強度を高めた合金鋼（クロモリ）は、細いパイプで丈夫なフレームを作れるため、ランドナーやツーリング車で今も好まれている。</p>
+</section>
+</section>
+<section id="id6">
+<h2>駆動系<a class="headerlink" href="#id6" title="Link to this heading"></a></h2>
+<p>駆動系は、ペダルを踏む力を後輪に伝える部品の集まりである。力の流れは <a class="reference internal" href="01_overview.html#fig-power"><span class="std std-numref">図 2</span></a> に示した。</p>
+<ul class="simple">
+<li><p><strong>ペダル</strong>：足を乗せて踏む部品。普通のペダル（フラットペダル）のほか、専用の靴を固定するビンディングペダルがある。</p></li>
+<li><p><strong>クランク</strong>：ペダルとチェーンリングをつなぐ棒。てこの働きで、踏む力を回転の力に変える。長さは 165〜175 mm 程度が一般的である。</p></li>
+<li><p><strong>チェーンリング</strong>：クランクと一緒に回る前の歯車。スポーツ車では 2 枚または 1 枚が多い。</p></li>
+<li><p><strong>チェーン</strong>：前後の歯車をつなぎ、回転を伝える。</p></li>
+<li><p><strong>スプロケット</strong>：後輪に付いた歯車。スポーツ車では大きさの違う 8〜12 枚を重ねたものが多い。</p></li>
+<li><p><strong>ボトムブラケット（BB）</strong>：フレームの下部でクランクを支える軸受け。</p></li>
+</ul>
+<section id="id7">
+<h3>ギア比と進む距離<a class="headerlink" href="#id7" title="Link to this heading"></a></h3>
+<p>前の歯車の歯数と後ろの歯車の歯数の比を <a class="reference internal" href="glossary.html#term-2"><span class="xref std std-term">ギア比</span></a> という。</p>
+<div class="math notranslate nohighlight">
+\[\text{ギア比} = \frac{\text{前の歯車の歯数}}{\text{後ろの歯車の歯数}}\]</div>
+<p>ペダルを 1 回転させると、後輪はギア比の数だけ回転する。したがって、ペダル 1 回転で進む距離は次の式で求められる。</p>
+<div class="math notranslate nohighlight">
+\[\text{ペダル 1 回転で進む距離} = \text{ギア比} \times \text{タイヤの周長}\]</div>
+<p>たとえば、前の歯車が 50 枚、後ろの歯車が 25 枚ならギア比は 2 であり、周長 2.1 m のタイヤでは、ペダル 1 回転で 4.2 m 進む。ギア比が大きいほど 1 回転で遠くまで進むが、ペダルは重くなる。ギア比が小さいほどペダルは軽くなるが、同じ速さで走るにはペダルを速く回す必要がある。</p>
+<p><a class="reference internal" href="#fig-gear"><span class="std std-numref">図 4</span></a> は、前の歯車と後ろの歯車の組み合わせによって、ペダル 1 回転で進む距離がどう変わるかを示したものである。変速機があると、平地では遠くまで進む組み合わせ、上り坂では軽い組み合わせというように、状況に応じてペダルの重さを選べる。</p>
+<figure class="align-default" id="id22">
+<span id="fig-gear"></span><a class="reference internal image-reference" href="_images/gear_development.png"><img alt="ギアの組み合わせとペダル 1 回転で進む距離" src="_images/gear_development.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">図 4 </span><span class="caption-text">ギアの組み合わせとペダル 1 回転で進む距離</span><a class="headerlink" href="#id22" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+</section>
+<section id="id8">
+<h2>変速機<a class="headerlink" href="#id8" title="Link to this heading"></a></h2>
+<p>変速機には、外装変速と内装変速の 2 つの方式がある。</p>
+<table class="docutils align-default" id="id23">
+<caption><span class="caption-number">表 5 </span><span class="caption-text">変速機の方式</span><a class="headerlink" href="#id23" title="Link to this table"></a></caption>
+<colgroup>
+<col style="width: 16.0%" />
+<col style="width: 34.0%" />
+<col style="width: 25.0%" />
+<col style="width: 25.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>方式</p></th>
+<th class="head"><p>仕組み</p></th>
+<th class="head"><p>長所</p></th>
+<th class="head"><p>短所</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>外装変速</p></td>
+<td><p><a class="reference internal" href="glossary.html#term-18"><span class="xref std std-term">ディレイラー</span></a> という部品がチェーンを横に動かし、大きさの違う歯車にかけ替える。</p></td>
+<td><p>段数が多く、軽い。効率が良い。</p></td>
+<td><p>部品がむき出しで汚れやすい。止まったままでは変速できない。</p></td>
+</tr>
+<tr class="row-odd"><td><p>内装変速</p></td>
+<td><p>後輪のハブ（車軸部分）の内部にある歯車の組み合わせを切り替える。</p></td>
+<td><p>汚れに強く、手入れが楽。止まったままでも変速できる。</p></td>
+<td><p>重い。段数が少ない（3〜8 段程度）。</p></td>
+</tr>
+</tbody>
+</table>
+<p>スポーツ車の多くは外装変速、シティサイクルの多くは内装 3 段変速か、変速なしである。</p>
+</section>
+<section id="id9">
+<h2>ブレーキ<a class="headerlink" href="#id9" title="Link to this heading"></a></h2>
+<p>ブレーキは安全に直結する最も重要な部品である。道路交通法では、前輪と後輪の両方にブレーキを備えることが義務付けられている。ブレーキには次のような種類がある。</p>
+<table class="docutils align-default" id="id24">
+<caption><span class="caption-number">表 6 </span><span class="caption-text">ブレーキの主な種類</span><a class="headerlink" href="#id24" title="Link to this table"></a></caption>
+<colgroup>
+<col style="width: 22.0%" />
+<col style="width: 18.0%" />
+<col style="width: 60.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>種類</p></th>
+<th class="head"><p>分類</p></th>
+<th class="head"><p>特徴</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>キャリパーブレーキ</p></td>
+<td><p>リムブレーキ</p></td>
+<td><p>ブレーキシュー（ゴムの部品）でリムを両側から挟む。軽く、ロードバイクやシティサイクルの前輪に多い。</p></td>
+</tr>
+<tr class="row-odd"><td><p>V ブレーキ</p></td>
+<td><p>リムブレーキ</p></td>
+<td><p>長いアームでリムを挟む。効きが強く、クロスバイクやシティサイクルに多い。</p></td>
+</tr>
+<tr class="row-even"><td><p>カンチブレーキ</p></td>
+<td><p>リムブレーキ</p></td>
+<td><p>フレームの台座に付けたアームでリムを挟む。泥がたまりにくく、ランドナーやシクロクロス車で使われてきた。</p></td>
+</tr>
+<tr class="row-odd"><td><p>ディスクブレーキ</p></td>
+<td><p>ディスクブレーキ</p></td>
+<td><p>車輪の中心に付けた円盤（ディスクローター）をブレーキパッドで挟む。雨の日でも効きが落ちにくい。ワイヤーで引く機械式と、油圧で押す油圧式がある。</p></td>
+</tr>
+<tr class="row-even"><td><p>ローラーブレーキ・バンドブレーキ</p></td>
+<td><p>ハブブレーキ</p></td>
+<td><p>後輪のハブの部分で回転を止める。雨の影響を受けにくく、シティサイクルの後輪に多い。</p></td>
+</tr>
+</tbody>
+</table>
+<p>リムブレーキは、リムが雨でぬれると効きが落ちる。ぬれた路面では早めにブレーキをかけることが大切である（<a class="reference internal" href="08_safety.html#ch-safety"><span class="std std-ref">第 8 章 安全な乗り方</span></a> で述べる）。本書では、リムブレーキでリムに当たる部品を「ブレーキシュー」、ディスクブレーキでディスクローターに当たる部品を「ブレーキパッド」と呼び分ける。</p>
+</section>
+<section id="id10">
+<h2>ホイールとタイヤ<a class="headerlink" href="#id10" title="Link to this heading"></a></h2>
+<section id="id11">
+<h3>ホイールの構成<a class="headerlink" href="#id11" title="Link to this heading"></a></h3>
+<p>ホイール（車輪）は、中心の <strong>ハブ</strong>、外周の <strong>リム</strong>、両者をつなぐ細い針金の <strong>スポーク</strong> から成る。リムの外側に、空気を入れた <strong>チューブ</strong> と、それを覆う <strong>タイヤ</strong> がはまる。チューブを使わず、タイヤとリムで空気を保つ「チューブレス」という方式もある。</p>
+</section>
+<section id="id12">
+<h3>タイヤのサイズ表記<a class="headerlink" href="#id12" title="Link to this heading"></a></h3>
+<p>タイヤのサイズにはいくつかの表記方法があり、慣れないと分かりにくい。主な表記を次に示す。</p>
+<table class="docutils align-default" id="id25">
+<caption><span class="caption-number">表 7 </span><span class="caption-text">タイヤのサイズ表記の例</span><a class="headerlink" href="#id25" title="Link to this table"></a></caption>
+<colgroup>
+<col style="width: 25.0%" />
+<col style="width: 20.0%" />
+<col style="width: 55.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>表記の例</p></th>
+<th class="head"><p>ETRTO 表記</p></th>
+<th class="head"><p>主な用途</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>27×1-3/8</p></td>
+<td><p>37-630</p></td>
+<td><p>27 インチのシティサイクル</p></td>
+</tr>
+<tr class="row-odd"><td><p>26×1-3/8</p></td>
+<td><p>37-590</p></td>
+<td><p>26 インチのシティサイクル</p></td>
+</tr>
+<tr class="row-even"><td><p>650A（26×1-3/8 と同じリム径）</p></td>
+<td><p>35-590 など</p></td>
+<td><p>古くからのランドナー</p></td>
+</tr>
+<tr class="row-odd"><td><p>650B（27.5 インチと同じリム径）</p></td>
+<td><p>42-584 など</p></td>
+<td><p>ランドナー、マウンテンバイク、グラベルバイク</p></td>
+</tr>
+<tr class="row-even"><td><p>700×28C</p></td>
+<td><p>28-622</p></td>
+<td><p>ロードバイク、クロスバイク</p></td>
+</tr>
+<tr class="row-odd"><td><p>20×1.75</p></td>
+<td><p>47-406</p></td>
+<td><p>小径車、折りたたみ自転車</p></td>
+</tr>
+</tbody>
+</table>
+<p>最も確実なのは、タイヤの側面に書かれている <a class="reference internal" href="glossary.html#term-ETRTO"><span class="xref std std-term">ETRTO</span></a> 表記（例：28-622）である。前の数字がタイヤの幅（mm）、後ろの数字がタイヤをはめるリムの直径（mm）を表す。「26 インチ」のようにインチ表記が同じでもリムの直径が異なる場合があり、互換性がないことがあるため、タイヤを買い替えるときは ETRTO 表記を確認する。</p>
+</section>
+<section id="id13">
+<h3>タイヤの種類<a class="headerlink" href="#id13" title="Link to this heading"></a></h3>
+<p>タイヤは、太さと表面の模様（トレッド）で性格が変わる。細くて表面がなめらかなタイヤは舗装路で抵抗が小さく速く走れる。太くて凹凸のあるタイヤは、未舗装路でも滑りにくく、衝撃をやわらげる。</p>
+</section>
+<section id="id14">
+<h3>バルブの種類<a class="headerlink" href="#id14" title="Link to this heading"></a></h3>
+<p>チューブに空気を入れる口（バルブ）には 3 種類がある。空気入れの口金がバルブに合っていないと空気を入れられないため、自分の自転車のバルブを確認しておく。</p>
+<table class="docutils align-default" id="id26">
+<caption><span class="caption-number">表 8 </span><span class="caption-text">バルブの種類</span><a class="headerlink" href="#id26" title="Link to this table"></a></caption>
+<colgroup>
+<col style="width: 25.0%" />
+<col style="width: 45.0%" />
+<col style="width: 30.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>種類</p></th>
+<th class="head"><p>特徴</p></th>
+<th class="head"><p>主な用途</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>英式（ダンロップバルブ）</p></td>
+<td><p>構造が簡単。一般的な空気入れで入れられるが、空気圧を正確に測りにくい。</p></td>
+<td><p>シティサイクル</p></td>
+</tr>
+<tr class="row-odd"><td><p>仏式（フレンチバルブ）</p></td>
+<td><p>細く、高い空気圧に向く。先端のねじをゆるめてから空気を入れる。</p></td>
+<td><p>ロードバイク、クロスバイク</p></td>
+</tr>
+<tr class="row-even"><td><p>米式（シュレーダーバルブ）</p></td>
+<td><p>自動車と同じ形式。丈夫で、空気圧を測りやすい。</p></td>
+<td><p>マウンテンバイク、一部のクロスバイク</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="id15">
+<h2>ハンドル、サドル、その他<a class="headerlink" href="#id15" title="Link to this heading"></a></h2>
+<section id="id16">
+<h3>ハンドル<a class="headerlink" href="#id16" title="Link to this heading"></a></h3>
+<p>ハンドルは、向きを変え、上半身を支える部品である。フレームとハンドルは <strong>ステム</strong> という部品でつながっている。主な形を次に示す。</p>
+<ul class="simple">
+<li><p><strong>アップハンドル</strong>：手前に曲がっていて、上体を起こした楽な姿勢で乗れる。シティサイクルに多い。</p></li>
+<li><p><strong>フラットハンドル</strong>：まっすぐな形。操作しやすく、クロスバイクやマウンテンバイクに多い。</p></li>
+<li><p><strong>ドロップハンドル</strong>：下に曲がった形。握る位置を変えられ、前傾した空気抵抗の小さい姿勢もとれる。ロードバイクやランドナーに使われる。</p></li>
+</ul>
+</section>
+<section id="id17">
+<h3>サドルとシートポスト<a class="headerlink" href="#id17" title="Link to this heading"></a></h3>
+<p>サドルは座る部品で、<strong>シートポスト</strong> という棒でフレームに差し込まれている。シートポストの差し込み量を変えると、サドルの高さを調整できる。適切な高さについては <a class="reference internal" href="09_riding_tips.html#ch-riding-tips"><span class="std std-ref">第 9 章 快適に乗るコツ</span></a> で述べる。</p>
+</section>
+<section id="id18">
+<h3>その他の部品<a class="headerlink" href="#id18" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><strong>スタンド</strong>：駐輪時に自転車を立てる。シティサイクルには標準で付くが、スポーツ車には付かないことが多い。</p></li>
+<li><p><strong>泥よけ</strong>：タイヤが跳ね上げる水や泥から体と自転車を守る。</p></li>
+<li><p><strong>キャリア</strong>：荷物を載せる台。後ろに付けるリアキャリアと、前に付けるフロントキャリアがある。</p></li>
+<li><p><strong>かご</strong>：シティサイクルの前に付く荷物入れ。</p></li>
+<li><p><strong>ライト、ベル、反射器材</strong>：法令や条例で備えることが求められている安全のための装備（<a class="reference internal" href="06_equipment.html#ch-equipment"><span class="std std-ref">第 6 章 装備とアクセサリー</span></a> で述べる）。</p></li>
+</ul>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="01_overview.html" class="btn btn-neutral float-left" title="第 1 章 自転車の概要" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="03_types.html" class="btn btn-neutral float-right" title="第 3 章 自転車の種類" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Nunu_3060.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
